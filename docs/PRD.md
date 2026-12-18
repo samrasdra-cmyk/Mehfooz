@@ -127,6 +127,39 @@ The current hackathon scope does not:
   database deployments require provider configuration and end-to-end
   verification.
 
+### 7.3 Alert system and Alert Agent
+
+The Alert Agent is the pipeline capability that prepares a notification bundle
+when the risk engine marks an analysis as critical. It is currently
+orchestrated by `app/pipeline.py`, with translation, speech, SMS, and route
+logic in their respective adapters and modules.
+
+The current notification flow is:
+
+1. Compare the computed risk score with the configured critical threshold. The
+   current scorer marks a result critical only when its score is strictly
+   greater than the threshold.
+2. Construct an English warning containing the region name, risk score, and
+   estimated lake area. Add a suggested route when the region has an entry in
+   the hard-coded demo route table.
+3. For each configured alert language (Urdu, Sindhi, and Pashto), translate
+   the message and request voice output.
+4. Send the translated message to each region recipient. When Twilio is not
+   configured, the SMS adapter logs and returns a mock result instead of
+   sending an SMS.
+5. Return the per-language alert data with the analysis and store whether an
+   alert bundle was generated in the analysis record.
+
+The current flow does not verify translation quality, confirm that a recipient
+received or understood a message, or wait for human approval before using
+configured live integrations. Demo recipient numbers and route text are
+placeholders. These constraints must be resolved through verified data,
+human review, consent, delivery monitoring, and authority-approved escalation
+procedures before any real-world use.
+
+**Team contribution:** Hafiz Muhammad Salman - Alert Agent module and
+PRD/documentation.
+
 ## 8. User journeys
 
 ### 8.1 Review a region

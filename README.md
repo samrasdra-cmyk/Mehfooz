@@ -57,6 +57,34 @@ The current scoring and image-analysis methods are prototypes and require
 validation against authoritative imagery and historical events before any
 operational use.
 
+## Alert system and Alert Agent
+
+The Alert Agent is the pipeline stage that turns a critical analysis into
+prepared notifications. It is coordinated by `app/pipeline.py` and uses the
+translation, voice, SMS, and demo-route adapters:
+
+1. The pipeline checks whether the risk score is above the configured critical
+   threshold. No alert bundle is generated if it is not.
+2. For a critical result, it creates an English warning with the region, score,
+   and estimated lake area, and adds a route from the local demo route table
+   when one is available.
+3. It prepares Urdu, Sindhi, and Pashto messages, requests voice output, and
+   sends each message to the region's configured recipients.
+4. With Twilio configured, SMS is sent through Twilio; otherwise, SMS is
+   recorded as a mock result. Translation and speech use configured providers
+   and their available fallbacks.
+5. The analysis record stores whether alerts were generated, and the API
+   response includes the per-language alert results.
+
+**Team contribution:** Hafiz Muhammad Salman - Alert Agent module and
+PRD/documentation.
+
+This is a prototype notification flow, not an approved emergency alert
+service. Demo recipients and route text are placeholders, translations and
+audio may be inaccurate or unavailable, and a generated or logged message
+does not establish that a recipient received or understood it. Keep live SMS
+credentials unset for demos.
+
 ## Technology
 
 | Area | Current implementation |

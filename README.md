@@ -153,14 +153,14 @@ requirements.txt      Base runtime and test dependencies
 requirements-full.txt Optional, heavier real-model integrations
 ```
 
-## Team
+## Team Members & Roles
 
-| Team member | Responsibility |
-| --- | --- |
-| Samra | Vision & Risk Agent / Core pipeline |
-| Hafiz Salman | PRD & README |
-| Zoha | Slides / Pitch |
-| Ihrar | Demo Video / QA |
+- **Samra Safdar:** Team Lead - Core Vision/Risk pipeline, GitHub management,
+  final submission.
+- **Hafiz Muhammad Salman:** Alert Agent module and PRD/documentation.
+- **Zoha Kashif:** RAG safety guidelines and Slides/Pitch Deck.
+- **Ihrar Khan:** Sample metrics data, QA/testing notes, and Demo video
+  walkthrough.
 
 ## Contributing
 

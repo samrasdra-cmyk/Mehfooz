@@ -1,3 +1,4 @@
+<img width="1877" height="921" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/d69a4a09-d5f4-4f0b-a798-3ea730535a72" />
 # Mehfooz
 
 ## PAKANGELS GENAI & AGENTIC AI TRAINING
@@ -20,6 +21,7 @@ Glacial lake conditions can change and downstream communities may have limited
 time to respond. Mehfooz demonstrates a workflow for selecting a monitored
 region, analyzing an image, reviewing a risk estimate, and preparing alerts in
 local languages.
+<img width="1890" height="948" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/2cd2e00b-446b-42b4-9fbd-7670863db176" />
 
 The current application includes:
 
@@ -190,11 +192,6 @@ requirements-full.txt Optional, heavier real-model integrations
 - **Ihrar Khan:** Sample metrics data, QA/testing notes, and Demo video
   walkthrough.
 
-## Contributing
 
-Contributions that improve demo reliability, explainability, accessibility, or
-the safety of the early-warning workflow are welcome. For changes to scoring,
-imagery, or alert behavior, include focused tests and describe assumptions and
-limitations in the pull request. Read the [PRD](docs/PRD.md) before proposing
 work so prototype capabilities remain distinct from future requirements.
 

@@ -191,7 +191,5 @@ requirements-full.txt Optional, heavier real-model integrations
 - **Zoha Kashif:** RAG safety guidelines and Slides/Pitch Deck.
 - **Ihrar Khan:** Sample metrics data, QA/testing notes, and Demo video
   walkthrough.
-
-
 work so prototype capabilities remain distinct from future requirements.
 

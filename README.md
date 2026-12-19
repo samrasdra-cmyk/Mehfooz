@@ -100,12 +100,12 @@ credentials unset for demos.
 | Translation and speech | Optional Google Cloud and LibreTranslate; Edge TTS, gTTS, and Indic Parler-TTS paths |
 | SMS | Optional Twilio integration; mock logging when not configured |
 
-## Run locally
+## Quick Start (run locally)
 
-Requirements: Python 3.11 (as used by the Docker image) and pip.
+No API keys are needed for a first run: without external credentials, the app uses its mock/demo fallbacks (for example, synthetic demo imagery and mock SMS; see [Configuration](#configuration-and-integrations)). The frontend is static and is served by FastAPI, so there is no npm install or frontend build step. Requirements: Python 3.11 (as used by the Docker image) and pip.
 
 ```bash
-git clone https://github.com/hsalman-saeed/Mehfooz.git
+git clone https://github.com/samrasdra-cmyk/Mehfooz.git
 cd Mehfooz
 python -m venv .venv
 ```

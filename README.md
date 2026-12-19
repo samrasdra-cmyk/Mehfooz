@@ -189,7 +189,7 @@ requirements-full.txt Optional, heavier real-model integrations
   final submission.
 - **Hafiz Muhammad Salman:** Alert Agent module and PRD/documentation.
 - **Zoha Kashif:** RAG safety guidelines and Slides/Pitch Deck.
-- **Ihrar Khan:** Sample metrics data, QA/testing notes, and Demo video
+- **Muhammad Ihrar:** Sample metrics data, QA/testing notes, and Demo video
   walkthrough.
 
 

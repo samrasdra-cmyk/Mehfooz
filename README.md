@@ -1,5 +1,5 @@
 <img width="1920" height="911" alt="Screenshot (90)" src="https://github.com/user-attachments/assets/c89e8629-50af-49e7-b992-ff182e531769" />
-<img width="1877" height="921" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/d69a4a09-d5f4-4f0b-a798-3ea730535a72" />
+
 # Mehfooz
 
 ## PAKANGELS GENAI & AGENTIC AI TRAINING
@@ -59,7 +59,7 @@ For detailed goals, requirements, constraints, and future work, see the
 The current scoring and image-analysis methods are prototypes and require
 validation against authoritative imagery and historical events before any
 operational use.
-
+<img width="1877" height="921" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/d69a4a09-d5f4-4f0b-a798-3ea730535a72" />
 ## Alert system and Alert Agent
 
 The Alert Agent is the pipeline stage that turns a critical analysis into
@@ -100,7 +100,7 @@ credentials unset for demos.
 | Scheduled analysis | Celery with Redis |
 | Translation and speech | Optional Google Cloud and LibreTranslate; Edge TTS, gTTS, and Indic Parler-TTS paths |
 | SMS | Optional Twilio integration; mock logging when not configured |
-<img width="1920" height="960" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/edc75a79-0c4f-4e36-a820-5647cb6c64be" />
+
 
 ## Quick Start (run locally)
 
@@ -132,7 +132,7 @@ uvicorn app.main:app --reload --port 8000
 Open [http://localhost:8000](http://localhost:8000) for the dashboard or
 [http://localhost:8000/docs](http://localhost:8000/docs) for the interactive
 API documentation.
-
+<img width="1920" height="960" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/edc75a79-0c4f-4e36-a820-5647cb6c64be" />
 To run the tests:
 
 ```bash

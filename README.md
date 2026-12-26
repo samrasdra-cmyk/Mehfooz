@@ -192,4 +192,4 @@ requirements-full.txt Optional, heavier real-model integrations
 - **Muhammad Ihrar:** Sample metrics data, QA/testing notes, and Demo video
   walkthrough.
 
-
+Built with ❤️ for Pakistan's future.

@@ -132,6 +132,7 @@ uvicorn app.main:app --reload --port 8000
 Open [http://localhost:8000](http://localhost:8000) for the dashboard or
 [http://localhost:8000/docs](http://localhost:8000/docs) for the interactive
 API documentation.
+
 <img width="1920" height="960" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/edc75a79-0c4f-4e36-a820-5647cb6c64be" />
 To run the tests:
 

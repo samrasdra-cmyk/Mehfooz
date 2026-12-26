@@ -1,3 +1,4 @@
+<img width="1920" height="911" alt="Screenshot (90)" src="https://github.com/user-attachments/assets/c89e8629-50af-49e7-b992-ff182e531769" />
 <img width="1877" height="921" alt="Screenshot (87)" src="https://github.com/user-attachments/assets/d69a4a09-d5f4-4f0b-a798-3ea730535a72" />
 # Mehfooz
 
@@ -99,6 +100,7 @@ credentials unset for demos.
 | Scheduled analysis | Celery with Redis |
 | Translation and speech | Optional Google Cloud and LibreTranslate; Edge TTS, gTTS, and Indic Parler-TTS paths |
 | SMS | Optional Twilio integration; mock logging when not configured |
+<img width="1920" height="960" alt="Screenshot (88)" src="https://github.com/user-attachments/assets/edc75a79-0c4f-4e36-a820-5647cb6c64be" />
 
 ## Quick Start (run locally)
 
@@ -141,6 +143,7 @@ python -m pytest
 
 The application can run without external credentials. Copy `.env.example` to
 `.env` to configure optional integrations. Never commit real credentials.
+![Uploading Screenshot (89).png…]()
 
 | Setting or credential | Purpose |
 | --- | --- |
